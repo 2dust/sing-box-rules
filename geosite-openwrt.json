@@ -1,0 +1,14 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "lede-project.org",
+                "openwrt.org"
+            ],
+            "domain_suffix": [
+                ".lede-project.org",
+                ".openwrt.org"
+            ]
+        }
+    ]
+}

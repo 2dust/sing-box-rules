@@ -1,0 +1,16 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "frontjs.com",
+                "pgyer.com",
+                "tracup.com"
+            ],
+            "domain_suffix": [
+                ".frontjs.com",
+                ".pgyer.com",
+                ".tracup.com"
+            ]
+        }
+    ]
+}

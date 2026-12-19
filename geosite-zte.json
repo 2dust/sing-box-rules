@@ -1,0 +1,24 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "nubia.cn",
+                "nubia.com",
+                "redmagic.com",
+                "zte.com.cn",
+                "ztedevices.com",
+                "ztemall.com",
+                "ztems.com"
+            ],
+            "domain_suffix": [
+                ".nubia.cn",
+                ".nubia.com",
+                ".redmagic.com",
+                ".zte.com.cn",
+                ".ztedevices.com",
+                ".ztemall.com",
+                ".ztems.com"
+            ]
+        }
+    ]
+}

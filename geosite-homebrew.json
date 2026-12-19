@@ -1,0 +1,11 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "brew.sh",
+                "homebrew.bintray.com"
+            ],
+            "domain_suffix": ".brew.sh"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "archlinux.de",
+                "archlinux.org",
+                "archlinux.page",
+                "archlinuxarm.org",
+                "archlinuxcn.org",
+                "pkgbuild.com"
+            ],
+            "domain_suffix": [
+                ".archlinux.de",
+                ".archlinux.org",
+                ".archlinux.page",
+                ".archlinuxarm.org",
+                ".archlinuxcn.org",
+                ".pkgbuild.com"
+            ]
+        }
+    ]
+}

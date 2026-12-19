@@ -1,0 +1,24 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "cici.com",
+                "ciciai.com",
+                "ciciaicdn.com",
+                "coze.com",
+                "dola.com",
+                "marscode.com",
+                "trae.ai"
+            ],
+            "domain_suffix": [
+                ".cici.com",
+                ".ciciai.com",
+                ".ciciaicdn.com",
+                ".coze.com",
+                ".dola.com",
+                ".marscode.com",
+                ".trae.ai"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "aiasahi.jp",
+                "asagaku.com",
+                "asahi.com",
+                "asahicom.jp",
+                "asakonet.co.jp",
+                "nikkansports.com",
+                "asahishimbun.sc.omtrdc.net"
+            ],
+            "domain_suffix": [
+                ".aiasahi.jp",
+                ".asagaku.com",
+                ".asahi.com",
+                ".asahicom.jp",
+                ".asakonet.co.jp",
+                ".nikkansports.com"
+            ]
+        }
+    ]
+}

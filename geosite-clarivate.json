@@ -1,0 +1,20 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "clarivate.com",
+                "isiknowledge.com",
+                "newisiknowledge.com",
+                "webofknowledge.com",
+                "webofscience.com"
+            ],
+            "domain_suffix": [
+                ".clarivate.com",
+                ".isiknowledge.com",
+                ".newisiknowledge.com",
+                ".webofknowledge.com",
+                ".webofscience.com"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "alborzinsurance.ir",
+                "bimeh.com",
+                "bimehasia.com",
+                "bimeonline.com",
+                "dana-insurance.com",
+                "dayins.com",
+                "hafezinsurance.ir",
+                "ihio.gov.ir",
+                "iraninsurance.ir",
+                "karafarin-insurance.ir",
+                "mellatinsurance.com",
+                "novininsurance.com",
+                "omid-insurance.ir",
+                "parsianinsurance.ir",
+                "razi-insurance.ir",
+                "risc.ir",
+                "sinainsurance.com",
+                "tamin.ir",
+                "tins.ir"
+            ],
+            "domain_suffix": [
+                ".alborzinsurance.ir",
+                ".bimeh.com",
+                ".bimehasia.com",
+                ".bimeonline.com",
+                ".dana-insurance.com",
+                ".dayins.com",
+                ".hafezinsurance.ir",
+                ".ihio.gov.ir",
+                ".iraninsurance.ir",
+                ".karafarin-insurance.ir",
+                ".mellatinsurance.com",
+                ".novininsurance.com",
+                ".omid-insurance.ir",
+                ".parsianinsurance.ir",
+                ".razi-insurance.ir",
+                ".risc.ir",
+                ".sinainsurance.com",
+                ".tamin.ir",
+                ".tins.ir"
+            ]
+        }
+    ]
+}
