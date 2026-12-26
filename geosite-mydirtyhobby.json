@@ -1,0 +1,14 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "mdhcdn.com",
+                "mydirtyhobby.com"
+            ],
+            "domain_suffix": [
+                ".mdhcdn.com",
+                ".mydirtyhobby.com"
+            ]
+        }
+    ]
+}

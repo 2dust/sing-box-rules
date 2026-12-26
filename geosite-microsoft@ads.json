@@ -1,0 +1,24 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "bingads.com",
+                "browser.events.data.msn.cn",
+                "browser.events.data.msn.com",
+                "clarity.ms",
+                "microsoftads.com",
+                "msads.net",
+                "nelreports.net"
+            ],
+            "domain_suffix": [
+                ".bingads.com",
+                ".browser.events.data.msn.cn",
+                ".browser.events.data.msn.com",
+                ".clarity.ms",
+                ".microsoftads.com",
+                ".msads.net",
+                ".nelreports.net"
+            ]
+        }
+    ]
+}

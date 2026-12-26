@@ -1,0 +1,20 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "duowan.com",
+                "dwstatic.com",
+                "yy.com",
+                "yyeshop.cn",
+                "yystatic.com"
+            ],
+            "domain_suffix": [
+                ".duowan.com",
+                ".dwstatic.com",
+                ".yy.com",
+                ".yyeshop.cn",
+                ".yystatic.com"
+            ]
+        }
+    ]
+}

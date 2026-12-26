@@ -1,0 +1,26 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "eziot.com",
+                "ezviz.com",
+                "hik-cloud.com",
+                "hik-express.com",
+                "hikiot.com",
+                "hikmall.com",
+                "hikvision.com",
+                "ys7.com"
+            ],
+            "domain_suffix": [
+                ".eziot.com",
+                ".ezviz.com",
+                ".hik-cloud.com",
+                ".hik-express.com",
+                ".hikiot.com",
+                ".hikmall.com",
+                ".hikvision.com",
+                ".ys7.com"
+            ]
+        }
+    ]
+}

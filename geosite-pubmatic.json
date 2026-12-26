@@ -1,0 +1,14 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "pubmatic.co.jp",
+                "pubmatic.com"
+            ],
+            "domain_suffix": [
+                ".pubmatic.co.jp",
+                ".pubmatic.com"
+            ]
+        }
+    ]
+}

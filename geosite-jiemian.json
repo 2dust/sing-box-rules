@@ -1,0 +1,26 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "cailianpress.com",
+                "chinastarmarket.cn",
+                "cls.cn",
+                "jiemian.com",
+                "jiemian.com.cn",
+                "jingpt.com",
+                "lanjinger.com",
+                "moer.cn"
+            ],
+            "domain_suffix": [
+                ".cailianpress.com",
+                ".chinastarmarket.cn",
+                ".cls.cn",
+                ".jiemian.com",
+                ".jiemian.com.cn",
+                ".jingpt.com",
+                ".lanjinger.com",
+                ".moer.cn"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "ads-api.duolingo.com",
+                "analytics.vpc.duolingo.com",
+                "duolingo.cn",
+                "duolingo.com",
+                "metrics.duolingo.com"
+            ],
+            "domain_suffix": [
+                ".ads-api.duolingo.com",
+                ".analytics.vpc.duolingo.com",
+                ".duolingo.cn",
+                ".duolingo.com",
+                ".metrics.duolingo.com"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "dishworld.com",
+                "movenetworks.com",
+                "movetv.com",
+                "sling.com",
+                "slinginternational.com"
+            ],
+            "domain_suffix": [
+                ".dishworld.com",
+                ".movenetworks.com",
+                ".movetv.com",
+                ".sling.com",
+                ".slinginternational.com"
+            ]
+        }
+    ]
+}

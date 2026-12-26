@@ -1,0 +1,20 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "calorietech.com",
+                "gotokeep.com",
+                "keep.com",
+                "keep.com.cn",
+                "keepcdn.com"
+            ],
+            "domain_suffix": [
+                ".calorietech.com",
+                ".gotokeep.com",
+                ".keep.com",
+                ".keep.com.cn",
+                ".keepcdn.com"
+            ]
+        }
+    ]
+}

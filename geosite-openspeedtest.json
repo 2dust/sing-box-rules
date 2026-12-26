@@ -1,0 +1,18 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "open.cachefly.net",
+                "openspeedtest.com",
+                "openspeedtest.in",
+                "openspeedtest.org"
+            ],
+            "domain_suffix": [
+                ".open.cachefly.net",
+                ".openspeedtest.com",
+                ".openspeedtest.in",
+                ".openspeedtest.org"
+            ]
+        }
+    ]
+}

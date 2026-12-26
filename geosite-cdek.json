@@ -1,0 +1,16 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "ad-cdek.ru",
+                "cdek.ru",
+                "cdek.shopping"
+            ],
+            "domain_suffix": [
+                ".ad-cdek.ru",
+                ".cdek.ru",
+                ".cdek.shopping"
+            ]
+        }
+    ]
+}

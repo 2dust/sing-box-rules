@@ -1,0 +1,22 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "nexon.co.jp",
+                "nexon.com",
+                "nexon.io",
+                "nexon.net",
+                "nexoncdn.co.kr",
+                "nexongames.co.kr"
+            ],
+            "domain_suffix": [
+                ".nexon.co.jp",
+                ".nexon.com",
+                ".nexon.io",
+                ".nexon.net",
+                ".nexoncdn.co.kr",
+                ".nexongames.co.kr"
+            ]
+        }
+    ]
+}

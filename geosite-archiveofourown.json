@@ -1,0 +1,18 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "ao3.org",
+                "archiveofourown.com",
+                "archiveofourown.net",
+                "archiveofourown.org"
+            ],
+            "domain_suffix": [
+                ".ao3.org",
+                ".archiveofourown.com",
+                ".archiveofourown.net",
+                ".archiveofourown.org"
+            ]
+        }
+    ]
+}
