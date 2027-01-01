@@ -1,0 +1,18 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "ccstatic.org",
+                "creativecommons.engineering",
+                "creativecommons.org",
+                "licensebuttons.net"
+            ],
+            "domain_suffix": [
+                ".ccstatic.org",
+                ".creativecommons.engineering",
+                ".creativecommons.org",
+                ".licensebuttons.net"
+            ]
+        }
+    ]
+}

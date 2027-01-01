@@ -1,0 +1,8 @@
+{
+    "rules": [
+        {
+            "domain": "tns-counter.ru",
+            "domain_suffix": ".tns-counter.ru"
+        }
+    ]
+}

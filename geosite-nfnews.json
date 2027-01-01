@@ -1,0 +1,24 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "infzm.com",
+                "nfncb.cn",
+                "nfnews.com",
+                "nfpeople.com",
+                "nfzmy.com",
+                "oeeee.com",
+                "southcn.com"
+            ],
+            "domain_suffix": [
+                ".infzm.com",
+                ".nfncb.cn",
+                ".nfnews.com",
+                ".nfpeople.com",
+                ".nfzmy.com",
+                ".oeeee.com",
+                ".southcn.com"
+            ]
+        }
+    ]
+}

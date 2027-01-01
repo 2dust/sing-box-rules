@@ -1,0 +1,16 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "challenges.cloudflare-cn.com",
+                "recaptcha-cn.net",
+                "recaptcha.net"
+            ],
+            "domain_suffix": [
+                ".challenges.cloudflare-cn.com",
+                ".recaptcha-cn.net",
+                ".recaptcha.net"
+            ]
+        }
+    ]
+}

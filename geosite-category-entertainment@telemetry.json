@@ -1,0 +1,20 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "analytics-sg.tiktok.com",
+                "analytics.tiktok.com",
+                "insights-collector.gog.com",
+                "log-upload-os.hoyoverse.com",
+                "disney.my.sentry.io",
+                "sentry.ppy.sh"
+            ],
+            "domain_suffix": [
+                ".analytics-sg.tiktok.com",
+                ".analytics.tiktok.com",
+                ".insights-collector.gog.com",
+                ".log-upload-os.hoyoverse.com"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "louisvuitton.cn",
+                "louisvuitton.com",
+                "lvcampaign.com"
+            ],
+            "domain_suffix": [
+                ".louisvuitton.cn",
+                ".louisvuitton.com",
+                ".lvcampaign.com"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "coocaa.com",
+                "coocaatv.com",
+                "skyworth.com",
+                "skyworthbox.com",
+                "skyworthdigital.com",
+                "skyworthiot.com",
+                "xiaopaitech.com"
+            ],
+            "domain_suffix": [
+                ".coocaa.com",
+                ".coocaatv.com",
+                ".skyworth.com",
+                ".skyworthbox.com",
+                ".skyworthdigital.com",
+                ".skyworthiot.com",
+                ".xiaopaitech.com"
+            ]
+        }
+    ]
+}

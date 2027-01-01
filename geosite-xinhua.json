@@ -1,0 +1,28 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "cnfin.com",
+                "mcndata.cn",
+                "news.cn",
+                "newscdn.cn",
+                "newsimg.cn",
+                "shuwen.com",
+                "xinhuanet.com",
+                "xinhuaxmt.com",
+                "xinhuazhiyun.com"
+            ],
+            "domain_suffix": [
+                ".cnfin.com",
+                ".mcndata.cn",
+                ".news.cn",
+                ".newscdn.cn",
+                ".newsimg.cn",
+                ".shuwen.com",
+                ".xinhuanet.com",
+                ".xinhuaxmt.com",
+                ".xinhuazhiyun.com"
+            ]
+        }
+    ]
+}

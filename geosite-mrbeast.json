@@ -1,0 +1,26 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "beastgames.com",
+                "beastphilanthropy.org",
+                "feastables.com",
+                "lunchly.com",
+                "mrbeast.store",
+                "mrbeastburger.com",
+                "mrbeastjobs.com",
+                "themostdangerousgames.com"
+            ],
+            "domain_suffix": [
+                ".beastgames.com",
+                ".beastphilanthropy.org",
+                ".feastables.com",
+                ".lunchly.com",
+                ".mrbeast.store",
+                ".mrbeastburger.com",
+                ".mrbeastjobs.com",
+                ".themostdangerousgames.com"
+            ]
+        }
+    ]
+}

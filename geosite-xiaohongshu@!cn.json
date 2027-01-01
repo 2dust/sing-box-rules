@@ -1,0 +1,16 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "rednote.com.my",
+                "rednote.com",
+                "rednotecdn.com"
+            ],
+            "domain_suffix": [
+                ".rednote.com.my",
+                ".rednote.com",
+                ".rednotecdn.com"
+            ]
+        }
+    ]
+}

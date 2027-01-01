@@ -1,0 +1,14 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "showtime.com",
+                "showtimeanytime.com"
+            ],
+            "domain_suffix": [
+                ".showtime.com",
+                ".showtimeanytime.com"
+            ]
+        }
+    ]
+}

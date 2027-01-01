@@ -1,0 +1,11 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "ppy.sh",
+                "sentry.ppy.sh"
+            ],
+            "domain_suffix": ".ppy.sh"
+        }
+    ]
+}

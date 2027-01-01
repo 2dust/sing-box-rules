@@ -1,0 +1,16 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "debian.map.fastlydns.net",
+                "debian.org",
+                "dotdeb.org"
+            ],
+            "domain_suffix": [
+                ".debian.map.fastlydns.net",
+                ".debian.org",
+                ".dotdeb.org"
+            ]
+        }
+    ]
+}

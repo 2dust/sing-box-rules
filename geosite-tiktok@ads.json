@@ -1,0 +1,16 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "ads-api.tiktok.com",
+                "ads-sg.tiktok.com",
+                "ads.tiktok.com"
+            ],
+            "domain_suffix": [
+                ".ads-api.tiktok.com",
+                ".ads-sg.tiktok.com",
+                ".ads.tiktok.com"
+            ]
+        }
+    ]
+}

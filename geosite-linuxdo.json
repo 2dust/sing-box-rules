@@ -1,0 +1,14 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "ldstatic.com",
+                "linux.do"
+            ],
+            "domain_suffix": [
+                ".ldstatic.com",
+                ".linux.do"
+            ]
+        }
+    ]
+}

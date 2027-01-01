@@ -1,0 +1,16 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "da-files.com",
+                "deviantart.com",
+                "deviantart.net"
+            ],
+            "domain_suffix": [
+                ".da-files.com",
+                ".deviantart.com",
+                ".deviantart.net"
+            ]
+        }
+    ]
+}

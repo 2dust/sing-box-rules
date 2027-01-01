@@ -1,0 +1,10 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "stats.wordpress.com",
+                "stats.wp.com"
+            ]
+        }
+    ]
+}
